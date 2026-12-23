@@ -23,28 +23,28 @@
 <text x="52" y="167.0" text-anchor="end" font-size="21" fill="#9a9a9a">50</text>
 <path d="M66.4,410.0 V389.0 Q66.4,385.0 70.4,385.0 H79.5 Q83.5,385.0 83.5,389.0 V410.0 Z" fill="lightskyblue"/>
 <text x="75.0" y="444" text-anchor="middle" font-size="21" fill="#9a9a9a">2001</text>
-<path d="M92.3,410.0 V359.0 Q92.3,355.0 96.3,355.0 H105.4 Q109.4,355.0 109.4,359.0 V410.0 Z" fill="lightskyblue"/>
-<rect x="118.3" y="335.0" width="17.1" height="75.0" fill="lightskyblue"/>
-<path d="M118.3,335.0 V334.0 Q118.3,330.0 122.3,330.0 H131.4 Q135.4,330.0 135.4,334.0 V335.0 Z" fill="#ff6b81"/>
-<rect x="144.2" y="370.0" width="17.1" height="40.0" fill="lightskyblue"/>
-<path d="M144.2,370.0 V369.0 Q144.2,365.0 148.2,365.0 H157.3 Q161.3,365.0 161.3,369.0 V370.0 Z" fill="#ff6b81"/>
-<rect x="170.1" y="345.0" width="17.1" height="65.0" fill="lightskyblue"/>
-<path d="M170.1,345.0 V339.0 Q170.1,335.0 174.1,335.0 H183.2 Q187.2,335.0 187.2,339.0 V345.0 Z" fill="#ff6b81"/>
+<path d="M92.3,410.0 V364.0 Q92.3,360.0 96.3,360.0 H105.4 Q109.4,360.0 109.4,364.0 V410.0 Z" fill="lightskyblue"/>
+<rect x="118.3" y="340.0" width="17.1" height="70.0" fill="lightskyblue"/>
+<path d="M118.3,340.0 V339.0 Q118.3,335.0 122.3,335.0 H131.4 Q135.4,335.0 135.4,339.0 V340.0 Z" fill="#ff6b81"/>
+<rect x="144.2" y="360.0" width="17.1" height="50.0" fill="lightskyblue"/>
+<path d="M144.2,360.0 V359.0 Q144.2,355.0 148.2,355.0 H157.3 Q161.3,355.0 161.3,359.0 V360.0 Z" fill="#ff6b81"/>
+<rect x="170.1" y="340.0" width="17.1" height="70.0" fill="lightskyblue"/>
+<path d="M170.1,340.0 V334.0 Q170.1,330.0 174.1,330.0 H183.2 Q187.2,330.0 187.2,334.0 V340.0 Z" fill="#ff6b81"/>
 <rect x="196.0" y="320.0" width="17.1" height="90.0" fill="lightskyblue"/>
 <path d="M196.0,320.0 V319.0 Q196.0,315.0 200.0,315.0 H209.1 Q213.1,315.0 213.1,319.0 V320.0 Z" fill="gold"/>
 <text x="204.6" y="444" text-anchor="middle" font-size="21" fill="#9a9a9a">2006</text>
 <rect x="221.9" y="335.0" width="17.1" height="75.0" fill="lightskyblue"/>
 <path d="M221.9,335.0 V334.0 Q221.9,330.0 225.9,330.0 H235.1 Q239.1,330.0 239.1,334.0 V335.0 Z" fill="#ff6b81"/>
-<path d="M247.9,410.0 V254.0 Q247.9,250.0 251.9,250.0 H261.0 Q265.0,250.0 265.0,254.0 V410.0 Z" fill="lightskyblue"/>
+<path d="M247.9,410.0 V259.0 Q247.9,255.0 251.9,255.0 H261.0 Q265.0,255.0 265.0,259.0 V410.0 Z" fill="lightskyblue"/>
 <path d="M273.8,410.0 V269.0 Q273.8,265.0 277.8,265.0 H286.9 Q290.9,265.0 290.9,269.0 V410.0 Z" fill="lightskyblue"/>
-<path d="M299.7,410.0 V264.0 Q299.7,260.0 303.7,260.0 H312.8 Q316.8,260.0 316.8,264.0 V410.0 Z" fill="lightskyblue"/>
+<path d="M299.7,410.0 V269.0 Q299.7,265.0 303.7,265.0 H312.8 Q316.8,265.0 316.8,269.0 V410.0 Z" fill="lightskyblue"/>
 <rect x="325.6" y="305.0" width="17.1" height="105.0" fill="lightskyblue"/>
 <path d="M325.6,305.0 V299.0 Q325.6,295.0 329.6,295.0 H338.7 Q342.7,295.0 342.7,299.0 V305.0 Z" fill="#ff6b81"/>
 <text x="334.2" y="444" text-anchor="middle" font-size="21" fill="#9a9a9a">2011</text>
 <rect x="351.6" y="315.0" width="17.1" height="95.0" fill="lightskyblue"/>
 <path d="M351.6,315.0 V304.0 Q351.6,300.0 355.6,300.0 H364.7 Q368.7,300.0 368.7,304.0 V315.0 Z" fill="#ff6b81"/>
-<rect x="377.5" y="335.0" width="17.1" height="75.0" fill="lightskyblue"/>
-<path d="M377.5,335.0 V329.0 Q377.5,325.0 381.5,325.0 H390.6 Q394.6,325.0 394.6,329.0 V335.0 Z" fill="#ff6b81"/>
+<rect x="377.5" y="330.0" width="17.1" height="80.0" fill="lightskyblue"/>
+<path d="M377.5,330.0 V324.0 Q377.5,320.0 381.5,320.0 H390.6 Q394.6,320.0 394.6,324.0 V330.0 Z" fill="#ff6b81"/>
 <rect x="403.4" y="340.0" width="17.1" height="70.0" fill="lightskyblue"/>
 <path d="M403.4,340.0 V334.0 Q403.4,330.0 407.4,330.0 H416.5 Q420.5,330.0 420.5,334.0 V340.0 Z" fill="#ff6b81"/>
 <rect x="429.3" y="335.0" width="17.1" height="75.0" fill="lightskyblue"/>
