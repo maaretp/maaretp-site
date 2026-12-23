@@ -47,15 +47,15 @@
 <rect x="403.4" y="340.0" width="17.1" height="70.0" fill="lightskyblue"/>
 <path d="M403.4,340.0 V339.0 Q403.4,335.0 407.4,335.0 H416.5 Q420.5,335.0 420.5,339.0 V340.0 Z" fill="#ff6b81"/>
 <rect x="429.3" y="335.0" width="17.1" height="75.0" fill="lightskyblue"/>
-<rect x="429.3" y="255.0" width="17.1" height="80.0" fill="#ff6b81"/>
-<path d="M429.3,255.0 V249.0 Q429.3,245.0 433.3,245.0 H442.4 Q446.4,245.0 446.4,249.0 V255.0 Z" fill="gold"/>
+<rect x="429.3" y="265.0" width="17.1" height="70.0" fill="#ff6b81"/>
+<path d="M429.3,265.0 V249.0 Q429.3,245.0 433.3,245.0 H442.4 Q446.4,245.0 446.4,249.0 V265.0 Z" fill="gold"/>
 <rect x="455.3" y="355.0" width="17.1" height="55.0" fill="lightskyblue"/>
-<rect x="455.3" y="275.0" width="17.1" height="80.0" fill="#ff6b81"/>
-<path d="M455.3,275.0 V269.0 Q455.3,265.0 459.3,265.0 H468.4 Q472.4,265.0 472.4,269.0 V275.0 Z" fill="gold"/>
+<rect x="455.3" y="285.0" width="17.1" height="70.0" fill="#ff6b81"/>
+<path d="M455.3,285.0 V269.0 Q455.3,265.0 459.3,265.0 H468.4 Q472.4,265.0 472.4,269.0 V285.0 Z" fill="gold"/>
 <text x="463.8" y="444" text-anchor="middle" font-size="21" fill="#9a9a9a">2016</text>
 <rect x="481.2" y="365.0" width="17.1" height="45.0" fill="lightskyblue"/>
-<rect x="481.2" y="290.0" width="17.1" height="75.0" fill="#ff6b81"/>
-<path d="M481.2,290.0 V264.0 Q481.2,260.0 485.2,260.0 H494.3 Q498.3,260.0 498.3,264.0 V290.0 Z" fill="gold"/>
+<rect x="481.2" y="295.0" width="17.1" height="70.0" fill="#ff6b81"/>
+<path d="M481.2,295.0 V264.0 Q481.2,260.0 485.2,260.0 H494.3 Q498.3,260.0 498.3,264.0 V295.0 Z" fill="gold"/>
 <rect x="507.1" y="340.0" width="17.1" height="70.0" fill="lightskyblue"/>
 <rect x="507.1" y="295.0" width="17.1" height="45.0" fill="#ff6b81"/>
 <path d="M507.1,295.0 V279.0 Q507.1,275.0 511.1,275.0 H520.2 Q524.2,275.0 524.2,279.0 V295.0 Z" fill="gold"/>
@@ -66,12 +66,12 @@
 <rect x="558.9" y="290.0" width="17.1" height="55.0" fill="#ff6b81"/>
 <path d="M558.9,290.0 V279.0 Q558.9,275.0 562.9,275.0 H572.1 Q576.1,275.0 576.1,279.0 V290.0 Z" fill="gold"/>
 <rect x="584.9" y="370.0" width="17.1" height="40.0" fill="lightskyblue"/>
-<rect x="584.9" y="245.0" width="17.1" height="125.0" fill="#ff6b81"/>
-<path d="M584.9,245.0 V194.0 Q584.9,190.0 588.9,190.0 H598.0 Q602.0,190.0 602.0,194.0 V245.0 Z" fill="gold"/>
+<rect x="584.9" y="255.0" width="17.1" height="115.0" fill="#ff6b81"/>
+<path d="M584.9,255.0 V194.0 Q584.9,190.0 588.9,190.0 H598.0 Q602.0,190.0 602.0,194.0 V255.0 Z" fill="gold"/>
 <text x="593.4" y="444" text-anchor="middle" font-size="21" fill="#9a9a9a">2021</text>
 <rect x="610.8" y="365.0" width="17.1" height="45.0" fill="lightskyblue"/>
-<rect x="610.8" y="240.0" width="17.1" height="125.0" fill="#ff6b81"/>
-<path d="M610.8,240.0 V219.0 Q610.8,215.0 614.8,215.0 H623.9 Q627.9,215.0 627.9,219.0 V240.0 Z" fill="gold"/>
+<rect x="610.8" y="245.0" width="17.1" height="120.0" fill="#ff6b81"/>
+<path d="M610.8,245.0 V219.0 Q610.8,215.0 614.8,215.0 H623.9 Q627.9,215.0 627.9,219.0 V245.0 Z" fill="gold"/>
 <rect x="636.7" y="365.0" width="17.1" height="45.0" fill="lightskyblue"/>
 <rect x="636.7" y="330.0" width="17.1" height="35.0" fill="#ff6b81"/>
 <path d="M636.7,330.0 V314.0 Q636.7,310.0 640.7,310.0 H649.8 Q653.8,310.0 653.8,314.0 V330.0 Z" fill="gold"/>
