@@ -101,7 +101,7 @@ def build_svg(rows):
         if i == n - 1:
             out.append(f'<text x="{x+bw/2:.1f}" y="{y-8:.1f}" text-anchor="middle" font-size="22" '
                        f'font-weight="600" fill="white">{sum(parts)}</text>')
-        if (year - first) % 5 == 0 or i == n - 1:
+        if i == n - 1 or (year % 5 == 0 and last - year >= 3):  # skip a 5-year label that would crowd the last one
             out.append(f'<text x="{x+bw/2:.1f}" y="{top+ph+34}" text-anchor="middle" font-size="21" '
                        f'fill="{MUTED}">{year}</text>')
 
