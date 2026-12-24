@@ -6,7 +6,9 @@ Usage (from the repo root or this folder):
 Writes ../images/Talks<last year>.svg, styled like the page's talk cards:
 dark card background, Josefin Sans, and the card colours
 (lightskyblue = In Finland, #ff6b81 = International, gold = Keynotes).
-Online sessions are counted under In Finland.
+In Finland vs International goes by organiser and audience country, not venue:
+an online client event for a Finnish audience is In Finland, a foreign online
+conference is International.
 """
 import base64
 import pathlib
