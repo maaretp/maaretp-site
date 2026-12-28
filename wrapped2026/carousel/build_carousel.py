@@ -65,7 +65,7 @@ slides = [
     frame(6, f'''
 <h2>My <span>go-to</span> people</h2>
 {stat("459", "people I had conversations with, 289 of them one to one")}
-<p class="lead big">When I paired for results at work, I had my go-to people: Kristoffer, Antti, Aleksandra, Pirjo, Mika and Jouni.</p>'''),
+<p class="lead big">When I paired for results at work, I had my go-to people. My top 10 by one-on-one time: Kristoffer, Herve, Jouni, Aleksandra, Antti, Pirjo, Juuso, Mika, Ulla and Paula.</p>'''),
 
     frame(7, '''
 <h2>Results <span>at work</span></h2>
