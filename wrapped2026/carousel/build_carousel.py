@@ -1,10 +1,12 @@
 """Build the 2026 Wrapped LinkedIn carousel: slides.html and 2026-wrapped-carousel.pdf.
 
-Usage: python3 wrapped2026/carousel/build_carousel.py
-Slides are 1080x1350 (LinkedIn portrait 4:5), in maaretp-site colours and Josefin Sans.
+Usage: python3 wrapped2026/carousel/build_carousel.py            (LinkedIn: 1080x1350 PDF + PNGs here)
+       python3 wrapped2026/carousel/build_carousel.py --square   (Instagram: 1080x1080 PNGs in instagram/)
+Slides are in maaretp-site colours and Josefin Sans.
 """
 import base64
 import pathlib
+import sys
 
 from playwright.sync_api import sync_playwright
 
@@ -12,6 +14,9 @@ HERE = pathlib.Path(__file__).resolve().parent
 FONT = pathlib.Path.home() / "Documents/own-code/maaretp-site/past_talks/JosefinSans-latin.woff2"
 PINK = "#ff6b81"
 TOTAL = 10
+SQUARE = "--square" in sys.argv
+W, H = (1080, 1080) if SQUARE else (1080, 1350)
+OUT = HERE / "instagram" if SQUARE else HERE
 
 
 def logo(size=44):
@@ -106,15 +111,37 @@ slides = [
 <div class="kicker">What was your 2026 about?</div>''', "cover-slide"),
 ]
 
+SQUARE_CSS = f"""
+.slide {{ padding: 56px 80px; }}
+.body {{ gap: 26px; }}
+.count, .bottom {{ font-size: 22px; }}
+h1.cover {{ font-size: 170px; }}
+h2 {{ font-size: 60px; }}
+.kicker {{ font-size: 30px; }}
+.lead {{ font-size: 31px; }}
+.lead.big {{ font-size: 36px; }}
+.foot {{ font-size: 26px; }}
+.stat .num {{ zoom: 0.78; }}
+.stat .label {{ font-size: 30px; margin-top: 8px; }}
+.split .label {{ font-size: 26px; }}
+ul, ol {{ font-size: 31px; gap: 8px; }}
+ul.roomy {{ font-size: 38px; gap: 20px; }}
+ol.topics {{ font-size: 33px; gap: 6px; }}
+.cards {{ gap: 16px; }}
+.card {{ padding: 20px 30px; font-size: 26px; }}
+.card b {{ font-size: 30px; margin-bottom: 4px; }}
+.quote {{ font-size: 76px; }}
+"""
+
 font = base64.b64encode(FONT.read_bytes()).decode("ascii")
 html = f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><title>2026 Wrapped carousel</title>
 <style>
 @font-face {{ font-family: "Josefin Sans"; src: url(data:font/woff2;base64,{font}) format("woff2"); font-weight: 100 700; }}
-@page {{ size: 1080px 1350px; margin: 0; }}
+@page {{ size: {W}px {H}px; margin: 0; }}
 * {{ box-sizing: border-box; }}
 body {{ margin: 0; background: #101010; font-family: "Josefin Sans", sans-serif; color: #fff; }}
-.slide {{ width: 1080px; height: 1350px; background: #191919; padding: 72px 88px; display: flex; flex-direction: column; page-break-after: always; overflow: hidden; }}
+.slide {{ width: {W}px; height: {H}px; background: #191919; padding: 72px 88px; display: flex; flex-direction: column; page-break-after: always; overflow: hidden; }}
 .cover-slide {{ background: #101010; }}
 .top, .bottom {{ display: flex; justify-content: space-between; align-items: center; }}
 .logo {{ font-weight: 700; letter-spacing: 1px; color: #fff; }}
@@ -140,19 +167,25 @@ ol.topics li::marker {{ color: {PINK}; font-weight: 700; }}
 .card {{ background: #101010; border-radius: 20px; padding: 30px 36px; font-size: 32px; line-height: 1.4; color: #d8d8d8; }}
 .card b {{ display: block; color: {PINK}; font-size: 36px; margin-bottom: 6px; }}
 .quote {{ font-size: 88px; line-height: 1.12; font-weight: 700; }}
+{SQUARE_CSS if SQUARE else ""}
 </style></head><body>
 {"".join(slides)}
 </body></html>'''
 
-out_html = HERE / "slides.html"
+OUT.mkdir(exist_ok=True)
+out_html = OUT / "slides.html"
 out_html.write_text(html, encoding="utf-8")
 with sync_playwright() as p:
     browser = p.chromium.launch(channel="chrome")
-    page = browser.new_page(viewport={"width": 1080, "height": 1350})
+    page = browser.new_page(viewport={"width": W, "height": H})
     page.goto(out_html.as_uri())
     page.wait_for_timeout(300)
-    page.pdf(path=str(HERE / "2026-wrapped-carousel.pdf"), width="1080px", height="1350px", print_background=True)
+    overflow = page.eval_on_selector_all(".body", "els => els.map((e, i) => e.scrollHeight > e.clientHeight + 1 ? i + 1 : 0).filter(Boolean)")
+    if overflow:
+        print("WARNING: content overflows on slides", overflow)
+    if not SQUARE:
+        page.pdf(path=str(OUT / "2026-wrapped-carousel.pdf"), width=f"{W}px", height=f"{H}px", print_background=True)
     for i, el in enumerate(page.query_selector_all(".slide"), 1):
-        el.screenshot(path=str(HERE / f"slide-{i:02d}.png"))
+        el.screenshot(path=str(OUT / f"slide-{i:02d}.png"))
     browser.close()
-print("wrote", out_html, "and PDF + PNGs")
+print("wrote", out_html, "and PNGs" + ("" if SQUARE else " + PDF"))
